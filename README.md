@@ -5,7 +5,7 @@ Static site, no build step. Deploy the folder as-is on Netlify.
 ## Before going live
 1. Open `index.html`, find `var CONFIG` near the bottom and set:
    - `brand`  : the business name
-   - `phone`  : WhatsApp/call number with country code, digits only (e.g. `919876543210`)
+   - `phone`, `phone2`, `email` : contact details (phone numbers with country code, digits only)
    - `ratePerKm` : per-km rates if you want them shown (leave `null` for "Rate on request")
    - Photos: save your car photos as `images/crysta.jpg` and `images/dzire.jpg` (landscape, about 1200x750). The site picks them up automatically
    - `routes` : check the distances and add or remove destinations
