@@ -1,6 +1,6 @@
 # Markapur Travels website
 
-Static site, no build step. Deploy the folder as-is on Netlify.
+Static site, no build step. Hosted on Vercel at https://www.markapurtravels.com (auto-deploys from the `main` branch).
 
 ## Before going live
 1. Open `index.html`, find `var CONFIG` near the bottom and set:
@@ -13,7 +13,6 @@ Static site, no build step. Deploy the folder as-is on Netlify.
 3. If the business name changes, also update the `<title>`, meta description and the two JSON-LD blocks at the top of `index.html`.
 
 ## Deploy
-- Easiest: drag this folder onto https://app.netlify.com/drop
-- Or connect a Git repository in Netlify (publish directory: `.`, no build command).
+Push to `main`. Vercel redeploys automatically.
 
-Booking enquiries open in WhatsApp and are also saved under Netlify > Forms > "booking".
+Booking enquiries open in WhatsApp with the trip details filled in.

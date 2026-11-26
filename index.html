@@ -724,10 +724,8 @@ footer a{text-decoration:none}footer a:hover{color:var(--marigold)}
     </div>
 
     <div data-r="right" style="--d:.1s">
-      <form class="form" id="booking" name="booking" method="POST" data-netlify="true" netlify-honeypot="company-website" novalidate>
+      <form class="form" id="booking" name="booking" novalidate>
         <div class="screenbar"><span></span>Trip console<em>Pickup: Markapur</em></div>
-        <input type="hidden" name="form-name" value="booking">
-        <p hidden><label>Leave empty <input name="company-website" id="b-hp" tabindex="-1" autocomplete="off"></label></p>
         <div class="stack">
           <div class="grid2">
             <div class="field"><label for="b-name">Your name</label><input id="b-name" name="name" autocomplete="name" required></div>
@@ -982,12 +980,6 @@ var CONFIG = {
     $("#done-wa").href = waLink(msg);
     var done = $("#done"); done.classList.add("show"); done.focus({ preventScroll: true });
     done.scrollIntoView({ behavior: "smooth", block: "center" });
-    // On Netlify this also saves the enquiry under Forms. Elsewhere it quietly does nothing.
-    try {
-      if (/netlify\.app$|^(?!.*claude)/.test(location.hostname) && location.protocol === "https:" && !$("#b-hp").value) {
-        fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: new URLSearchParams(new FormData(form)).toString() }).catch(function(){});
-      }
-    } catch (x) {}
   });
   $("#done-copy").addEventListener("click", function(){
     var b = this;
