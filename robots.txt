@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://YOUR-SITE.netlify.app/sitemap.xml
+Sitemap: https://markapurtravels.com/sitemap.xml
